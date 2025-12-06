@@ -1,0 +1,108 @@
+.empty-message {
+  color: #777;
+  font-style: italic;
+  text-align: center;
+  padding: 30px;
+  font-size: 1.1em;
+}
+
+/* --- TABLE STYLE --- */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.student-table thead {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: #fff;
+}
+
+.student-table th,
+.student-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.student-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.5px;
+}
+
+.student-table tbody tr {
+  transition: background-color 0.25s, transform 0.2s ease;
+}
+
+.student-table tbody tr:hover {
+  background-color: #f9f9ff;
+  transform: scale(1.01);
+}
+
+.student-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.student-table td:first-child {
+  font-weight: 600;
+  color: #6366f1;
+  text-align: center;
+  width: 60px;
+}
+
+/* --- BUTTONS --- */
+.btn-edit,
+.btn-delete {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 8px;
+}
+
+.btn-edit {
+  background: #6366f1;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #4f46e5;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.4);
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .student-table {
+    font-size: 0.9em;
+  }
+  
+  .student-table th,
+  .student-table td {
+    padding: 10px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 6px 10px;
+    font-size: 0.8em;
+  }
+}
